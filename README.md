@@ -10,11 +10,7 @@
 
 </div>
 
-<br>
-
 UESTC 本科在读。写 C++ 和 Android，也手写网页——不喜欢为了一个按钮引入框架，能跑起来比好看重要。
-
-<br>
 
 ### 在做的东西
 
@@ -25,26 +21,21 @@ UESTC 本科在读。写 C++ 和 Android，也手写网页——不喜欢为了�
 | **[DYFCalamityBar](https://github.com/DrDYF/dyfcalamitybar)** | Minecraft Fabric 模组，灾厄风格的血条 HUD<br><sub>`Java` `Fabric`</sub> |
 | **[DrDYF.github.io](https://drdyf.github.io/)** | MC 启动器风格的个人站。手写 HTML/CSS/JS，没有框架，像素字体自己子集化过<br><sub>`HTML` `CSS`</sub> |
 
-<br>
-
 ### 现在
 
 - 五子棋引擎还在调：搜索剪枝、评估函数、Worker 里的耗时控制
 - 把个人站从"能看"改到"像同一个游戏"，顺便统一字体和图片体积
 - 课内写 C++，课外看算法
 
-<br>
-
 ### 工具
 
 <img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,html,css,git,linux,windows,vscode,idea&perline=12" alt="Skills" />
 
-<br>
-
-### 这块地
+<details>
+<summary>3D 贡献墙</summary>
 
 ![3D contribution wall](./profile-3d-contrib/profile-night-green.svg)
 
-<br>
+</details>
 
-<div align="center"><sub>最后更新 2026-12 · 主页 <a href="https://drdyf.github.io/">drdyf.github.io</a></sub></div>
+<div align="center"><sub>主页 <a href="https://drdyf.github.io/">drdyf.github.io</a> · 邮箱 <a href="mailto:Dr_DYF@drdyf.com">Dr_DYF@drdyf.com</a></sub></div>
