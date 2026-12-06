@@ -14,8 +14,6 @@
 
 Android / Algorithm Learning | UESTC 26
 
-电子科技大学 26 级本科生，用 C++ 写了人生第一个五子棋 AI：[GomokuAI](https://github.com/DrDYF/GomokuAI)，数学建模队 Octonauts 成员。
-
 ### Skills
 
 **Languages**
