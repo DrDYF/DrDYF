@@ -18,7 +18,7 @@ Android / Algorithm Learning | [UESTC](https://www.uestc.edu.cn/) Undergraduate
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,c,py,js&perline=7" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts&perline=7" alt="Languages" />
 
 **Tools & Systems**
 
