@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./.github/profile-cover.gif" alt="Dr_DYF cover" width="95%" />
+<img src="./.github/profile-cover.gif" alt="Dr_DYF cover" width="80%" />
 
 # 🎯 Dr_DYF
 
@@ -18,7 +18,7 @@ Android / Algorithm Learning | [UESTC](https://www.uestc.edu.cn/) Undergraduate
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts&perline=7" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js&perline=7" alt="Languages" />
 
 **Tools & Systems**
 
