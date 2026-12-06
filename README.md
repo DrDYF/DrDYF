@@ -22,7 +22,7 @@ Android / Algorithm Learning | [UESTC](https://www.uestc.edu.cn/) Undergraduate
 
 **Tools & Systems**
 
-<img src="https://skillicons.dev/icons?i=linux,git,vscode,idea&perline=7" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=windows,vscode,idea&perline=7" alt="Tools" />
 
 ### 3D Green Wall
 
