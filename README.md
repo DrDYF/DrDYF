@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./.github/profile-cover.png" alt="Dr_DYF cover" width="100%" />
+<img src="./.github/profile-cover.gif" alt="Dr_DYF cover" width="95%" />
 
-### 🎯 Dr_DYF
+# 🎯 Dr_DYF
 
 📧 Dr_DYF@drdyf.com · 🌐 [Blog](https://drdyf.github.io/) 
 
