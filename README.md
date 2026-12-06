@@ -32,10 +32,14 @@ UESTC 本科在读。写 C++ 和 Android，也手写网页——不喜欢为了�
 
 ### 技能
 
-| 语言 | 工具 |
-| :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=cpp,c,java,py,js" alt="Languages" /> | <img src="https://skillicons.dev/icons?i=git,linux,windows,vscode,idea" alt="Tools" /> |
-| <img src="./assets/skills-langs.svg" alt="Language skills" /> | <img src="./assets/skills-tools.svg" alt="Tool skills" /> |
+**语言**
+
+<img src="https://skillicons.dev/icons?i=cpp,c,java,py,js" alt="Languages" /><br>
+<img src="./assets/skills-langs.svg" alt="Language skills" />
+
+**工具 & 系统**
+
+<img src="https://skillicons.dev/icons?i=git,linux,windows,vscode,idea" alt="Tools" />
 
 <details>
 <summary>3D 贡献墙</summary>
