@@ -4,7 +4,7 @@
 
 ### 🎯 Dr_DYF
 
-📧 Dr_DYF@drdyf.com · 🌐 [UESTC](https://www.uestc.edu.cn/)
+📧 Dr_DYF@drdyf.com · 🌐 [Blog](https://drdyf.github.io/) 
 
 <img src="https://komarev.com/ghpvc/?username=DrDYF&style=flat-square&color=0e8f55" alt="profile views" />
 
@@ -12,7 +12,7 @@
 
 ### About Me
 
-Android / Algorithm Learning | UESTC 26
+Android / Algorithm Learning | [UESTC](https://www.uestc.edu.cn/) Undergraduate
 
 ### Skills
 
