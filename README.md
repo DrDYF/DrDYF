@@ -4,7 +4,7 @@
 
 电子科技大学 26 级本科生 | 算法与开发中
 
-📧 yourname@example.com · 🌐 [我的学校](https://www.uestc.edu.cn/)
+📧 Dr_DYF@drdyf.com · 🌐 [UESTC](https://www.uestc.edu.cn/)
 
 <img src="https://skillicons.dev/icons?i=cpp,c,py,js&perline=4" alt="Skills" />
 
