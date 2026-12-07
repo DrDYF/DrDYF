@@ -5,10 +5,10 @@
 <rect class="fill" x="115" y="12" width="17" height="9"/>
 <rect class="fill" x="134" y="12" width="17" height="9"/>
 <rect class="fill" x="153" y="12" width="17" height="9"/>
-<rect class="fill" x="172" y="12" width="17" height="9"/>
-<rect class="fill" x="191" y="12" width="17" height="9"/>
-<rect class="fill" x="210" y="12" width="17" height="9"/>
-<rect class="fill" x="229" y="12" width="17" height="9"/>
+<rect class="track" x="172" y="12" width="17" height="9"/>
+<rect class="track" x="191" y="12" width="17" height="9"/>
+<rect class="track" x="210" y="12" width="17" height="9"/>
+<rect class="track" x="229" y="12" width="17" height="9"/>
 <rect class="track" x="248" y="12" width="17" height="9"/>
 <rect class="track" x="267" y="12" width="17" height="9"/>
 <text class="lb" x="0" y="47">C</text>
@@ -16,8 +16,8 @@
 <rect class="fill" x="115" y="38" width="17" height="9"/>
 <rect class="fill" x="134" y="38" width="17" height="9"/>
 <rect class="fill" x="153" y="38" width="17" height="9"/>
-<rect class="fill" x="172" y="38" width="17" height="9"/>
-<rect class="fill" x="191" y="38" width="17" height="9"/>
+<rect class="track" x="172" y="38" width="17" height="9"/>
+<rect class="track" x="191" y="38" width="17" height="9"/>
 <rect class="track" x="210" y="38" width="17" height="9"/>
 <rect class="track" x="229" y="38" width="17" height="9"/>
 <rect class="track" x="248" y="38" width="17" height="9"/>
@@ -25,9 +25,9 @@
 <text class="lb" x="0" y="73">Java</text>
 <rect class="fill" x="96" y="64" width="17" height="9"/>
 <rect class="fill" x="115" y="64" width="17" height="9"/>
-<rect class="fill" x="134" y="64" width="17" height="9"/>
-<rect class="fill" x="153" y="64" width="17" height="9"/>
-<rect class="fill" x="172" y="64" width="17" height="9"/>
+<rect class="track" x="134" y="64" width="17" height="9"/>
+<rect class="track" x="153" y="64" width="17" height="9"/>
+<rect class="track" x="172" y="64" width="17" height="9"/>
 <rect class="track" x="191" y="64" width="17" height="9"/>
 <rect class="track" x="210" y="64" width="17" height="9"/>
 <rect class="track" x="229" y="64" width="17" height="9"/>

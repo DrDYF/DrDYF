@@ -1,0 +1,34 @@
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Local IDE settings
+.vs/
+*.user
+*.suo
+
+# Compiled binaries, libraries, and debug symbols
+main
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+*.ilk
+*.dSYM/
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Tools
+./tools/
