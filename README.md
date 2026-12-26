@@ -5,7 +5,7 @@
 <br>
 
 <a href="https://drdyf.cn/"><img src="https://img.shields.io/badge/Blog-drdyf.cn-4c9a4c?style=flat-square&labelColor=1b2228" alt="Blog"></a>
-<a href="mailto:Dr_DYF@drdyf.cn"><img src="https://img.shields.io/badge/Mail-Dr__DYF%40drdyf.cn-4c9a4c?style=flat-square&labelColor=1b2228" alt="Mail"></a>
+<a href="mailto:dr_dyf@drdyf.cn"><img src="https://img.shields.io/badge/Mail-dr__dyf%40drdyf.cn-4c9a4c?style=flat-square&labelColor=1b2228" alt="Mail"></a>
 <img src="https://komarev.com/ghpvc/?username=DrDYF&style=flat-square&color=4c9a4c&label=views" alt="Profile views">
 
 </div>
